@@ -12,6 +12,11 @@ const router = createRouter({
       component: MainPage
     },
     {
+      path: '/stronaGłówna',
+      name: 'mainPage',
+      component: () => import('../views/MainPage.vue')
+    },
+    {
       path: '/grupy',
       name: 'groups',
       component: () => import('../views/GroupsPage.vue')
@@ -25,6 +30,17 @@ const router = createRouter({
       path: '/kalendarz',
       name: 'kalendarz',
       component: () => import('../views/CalendarPage.vue')
+    },
+    {
+      path: '/przypisaneZadania',
+      name: 'przypisaneZadania',
+      component: () => import('../views/AssignedTasksPage.vue')
+    },
+    {
+      path: '/uczen/:studentId/zadanie/:taskId',
+      name: 'zadanieUcznia',
+      component: () => import('../views/TaskView.vue'),
+      props: true
     }
   ],
 })

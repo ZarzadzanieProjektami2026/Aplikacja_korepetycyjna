@@ -6,10 +6,13 @@ const router = useRouter()
 </script>
 <template>
     <div class="side-menu">
+        <button class="icon-btn" id="btn-main-page" @click="router.push('/stronaGłówna')">()</button>
+        <div class="btn-name">Strona Główna</div>
+
         <button class="icon-btn" id="btn-account">()</button>
         <div class="btn-name">Konto</div>
 
-        <button class="icon-btn" id="btn-tasks">()</button>
+        <button class="icon-btn" id="btn-tasks" @click="router.push('/przypisaneZadania')">()</button>
         <div class="btn-name">Zadania</div>
 
         <button class="icon-btn" id="btn-groups" @click="router.push('/grupy')">()</button>
@@ -25,7 +28,7 @@ const router = useRouter()
 </template>
 
 
-<style>
+<style scoped>
     * {
         font-family: 'Sour Gummy';
         color: var(--purple);
@@ -58,6 +61,6 @@ const router = useRouter()
         font-size: 13px;
         margin-bottom: 10px;
         margin-top: 5px;
-       
+        text-align: center;
     }
 </style>

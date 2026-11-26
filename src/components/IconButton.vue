@@ -19,7 +19,7 @@
     })
 </script>
 
-<style>
+<style scoped>
     .icon-button {
         height: 50px;
         display: flex;

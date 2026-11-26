@@ -11,15 +11,20 @@
         <div class="statistic-container">
             <div class="box-container first">
                 <div class="box-title">Liczba uczniów</div> <!--Dla ucznia Liczba ukończonych zadań-->
-                <div class="big-number">50</div>
+                <div class="statistic-result">
+                    <span>()</span>
+                    <div id="statistic-number">50</div>
+                </div>
             </div>
 
             <div class="box-container second">
                 <div class="box-title">Średni wynik</div>
-                <div class="big-number">50</div>
+                <div class="statistic-result">
+                    <span>()</span>
+                    <div id="statistic-number">50</div>
+                </div>
             </div>
 
-            <div class="box-container third"></div>
         </div>
 
         <div class="statistic-container">
@@ -45,7 +50,7 @@
     </div>
 </template>
 
-<style>
+<style scoped>
     *, body {
         color: var(--purple);
         font-size: 18px;
@@ -74,8 +79,17 @@
         gap: 10px;
     }
 
-    .big-number {
+    .statistic-result {
+        gap: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 150px;
+    }
+
+    #statistic-number, .statistic-result span {
         font-size: 58px;
+        
     }
 
     .box-container {

@@ -2,11 +2,11 @@
     <div class="student-panel">
         <span v-if="icon" class="icon">{{ icon }}</span>
         <span>{{ text }}</span>
-        <button class="delete-student">X</button>
+        <button class="action-student" @click="emit('action')">{{ buttonText }}</button>
     </div>
 </template>
 
-<script setup>
+<script setup lang="ts">
     defineProps({
         text: {
             type: String,
@@ -15,11 +15,19 @@
         icon: {
             type: String,
             default: ''
+        },
+        buttonText: {
+            type: String,
+            required: true
         }
     })
+
+    const emit = defineEmits<{
+        action: [];
+    }>();
 </script>
 
-<style>
+<style scoped>
     .student-panel {
         height: 40px;
         display: flex;
@@ -33,16 +41,18 @@
         justify-content: space-between;
     }
     
-    .delete-student {
+    .action-student {
         background: var(--orange);
         border: none;
         border-radius: 40px;
         width: 40px;
         height: 40px;
         cursor: pointer;
+        font-size: 20px;
+        text-align: center;
     }
 
-    .delete-student:hover {
+    .action-student:hover {
         background: var(--purple);
         color: white;
     }

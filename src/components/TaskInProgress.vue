@@ -46,7 +46,7 @@
     })
 </script>
 
-<style>
+<style scoped>
     .task-in-progress {
         width: 100%;
         height: 58px;
@@ -70,6 +70,8 @@
         cursor: pointer;
         font-size: 13px;
         margin-right: -5px;
+        font-family: 'Sour Gummy';
+        color: var(--purple);
     }
 
     .btn-continue:hover {
