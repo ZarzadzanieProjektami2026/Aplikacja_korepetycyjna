@@ -1,6 +1,9 @@
 <script setup lang="ts">
-import { ref, computed, onMounted, watch } from 'vue'
+import { ref, computed, onMounted } from 'vue'
+import { useRouter } from 'vue-router'
 import SideMenu from '@/components/SideMenu.vue'
+
+const router = useRouter()
 
 interface CalendarEvent {
   id: number
@@ -12,7 +15,7 @@ const API_URL = 'http://localhost:3000/api/events' //ADRES API
 const currentDate = ref(new Date())
 const events = ref<CalendarEvent[]>([])
 const isLoading = ref(false)
-const errorMessage=ref('')
+const errorMessage = ref('')
 
 const weekDays = ['Poniedziałek', 'Wtorek', 'Środa', 'Czwartek', 'Piątek', 'Sobota', 'Niedziela']
 
@@ -22,40 +25,38 @@ const monthNames = [
 ]
 
 const currentMonthName = computed(() => monthNames[currentDate.value.getMonth()])
-async function fetchEvents(){
-    isLoading.value=true
-    errorMessage.value=''
-    const year=currentDate.value.getFullYear()
-    const month=currentDate.value.getMonth()+1
 
-    try{
-        //rok i miesiac jako parametry zapytania
-        const response=await fetch(`${API_URL}?year=${year}&month=${month}`, {
-            headers: {
-                'Content-Type':'application/json',
-            }
-        })
+async function fetchEvents() {
+  isLoading.value = true
+  errorMessage.value = ''
+  const year = currentDate.value.getFullYear()
+  const month = currentDate.value.getMonth() + 1
 
-        if (!response.ok) {
-             throw new Error(`Błąd serwera: ${response.status}`)
-         }
+  try {
+    const response = await fetch(`${API_URL}?year=${year}&month=${month}`, {
+      headers: {
+        'Content-Type': 'application/json',
+      }
+    })
 
-        const data: CalendarEvent[] = await response.json()
-        events.value = data
-    } catch (err) {
+    if (!response.ok) {
+      throw new Error(`Błąd serwera: ${response.status}`)
+    }
+
+    const data: CalendarEvent[] = await response.json()
+    events.value = data
+  } catch (err) {
     console.error('Nie udalo sie pobrac danych:', err)
     errorMessage.value = 'Blad ladowania z serwera'
     events.value = []
-    } finally {
-        isLoading.value = false
-
-    }
+  } finally {
+    isLoading.value = false
+  }
 }
 
 onMounted(() => {
   fetchEvents()
 })
-
 
 function prevMonth() {
   currentDate.value = new Date(
@@ -105,6 +106,11 @@ function getEventsForDate(dateStr: string) {
   <SideMenu />
 
   <div class="container">
+ 
+    <button class="close-btn" @click="router.push('/dashboard')" title="Wróć na stronę główną">
+      x
+    </button>
+
     <div class="calendar-header">
       <div class="page-title">Kalendarz</div>
 
@@ -146,8 +152,10 @@ function getEventsForDate(dateStr: string) {
     </div>
   </div>
 </template>
+
 <style scoped>
 .container {
+  position: relative;
   background: var(--beige);
   margin-left: 65px;
   width: calc(100% - 65px);
@@ -156,6 +164,26 @@ function getEventsForDate(dateStr: string) {
   font-family: 'Sour Gummy', sans-serif;
   color: var(--purple);
   box-sizing: border-box;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  line-height: 1;
+  color: var(--purple);
+  font-family: inherit;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.close-btn:hover {
+  transform: scale(1.2);
+  opacity: 0.75;
 }
 
 .calendar-header {
@@ -168,7 +196,7 @@ function getEventsForDate(dateStr: string) {
 
 .page-title {
   font-size: clamp(32px, 4vw, 48px);
-  font-weight: bold;
+  font-weight: normal;
   color: var(--blue);
   justify-self: start;
 }
@@ -178,7 +206,7 @@ function getEventsForDate(dateStr: string) {
   align-items: center;
   justify-content: center;
   gap: 15px;
-  font-size: clamp(24px, 3vw, 34px);
+  font-size: clamp(36px, 3vw, 48px);
   color: var(--purple);
   white-space: nowrap;
 }
@@ -186,7 +214,7 @@ function getEventsForDate(dateStr: string) {
 .arrow-btn {
   background: none;
   border: none;
-  font-size: 30px;
+  font-size: 50px;
   cursor: pointer;
   color: var(--purple);
   font-family: inherit;
@@ -207,7 +235,7 @@ function getEventsForDate(dateStr: string) {
 }
 
 .weekday-label {
-  font-size: 15px;
+  font-size: 30px;
   color: var(--purple);
   overflow: hidden;
   text-overflow: ellipsis;
@@ -241,7 +269,7 @@ function getEventsForDate(dateStr: string) {
 }
 
 .day-number {
-  font-size: 16px;
+  font-size: 20px;
   color: var(--blue);
 }
 
@@ -252,7 +280,7 @@ function getEventsForDate(dateStr: string) {
 }
 
 .event-pill {
-  font-size: 13px;
+  font-size: 16px;
   padding: 4px 10px;
   border-radius: 12px;
   text-align: center;

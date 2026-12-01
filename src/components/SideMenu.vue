@@ -6,19 +6,19 @@ const router = useRouter()
 </script>
 <template>
     <div class="side-menu">
-        <button class="icon-btn" id="btn-account">()</button>
+        <button class="icon-btn" id="btn-account" @click="router.push('/mojekonto')">★</button>
         <div class="btn-name">Konto</div>
 
-        <button class="icon-btn" id="btn-tasks">()</button>
+        <button class="icon-btn" id="btn-tasks" @click="router.push('/grupy')">★</button>
         <div class="btn-name">Zadania</div>
 
-        <button class="icon-btn" id="btn-groups" @click="router.push('/grupy')">()</button>
+        <button class="icon-btn" id="btn-groups" @click="router.push('/grupy')">★</button>
         <div class="btn-name">Grupy</div>
 
-        <button class="icon-btn" id="btn-calendar" @click="router.push('/kalendarz')">()</button>
+        <button class="icon-btn" id="btn-calendar" @click="router.push('/kalendarz')">★</button>
         <div class="btn-name">Kalendarz</div>
 
-        <button class="icon-btn" id="btn-statistics" @click="router.push('/statystyki')">()</button>
+        <button class="icon-btn" id="btn-statistics" @click="router.push('/statystyki')">★</button>
         <div class="btn-name">Statystyki</div>
     </div>
 
