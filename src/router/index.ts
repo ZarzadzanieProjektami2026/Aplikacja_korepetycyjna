@@ -30,6 +30,11 @@ const router = createRouter({
       meta: { requiresAuth: true }
     },
     {
+      path: '/stronaGłówna',
+      name: 'mainPage',
+      component: () => import('../views/MainPage.vue')
+    },
+    {
       path: '/grupy',
       name: 'groups',
       component: () => import('../views/GroupsPage.vue'),
@@ -46,6 +51,18 @@ const router = createRouter({
       name: 'kalendarz',
       component: () => import('../views/CalendarPage.vue'),
        meta: { requiresAuth: true }
+    },
+    {
+      path: '/przypisaneZadania',
+      name: 'przypisaneZadania',
+      component: () => import('../views/AssignedTasksPage.vue'),
+       meta: { requiresAuth: true }
+    },
+    {
+      path: '/uczen/:studentId/zadanie/:taskId',
+      name: 'zadanieUcznia',
+      component: () => import('../views/TaskView.vue'),
+      props: true,
     }
   ],
 })

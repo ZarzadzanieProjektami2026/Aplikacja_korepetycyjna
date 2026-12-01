@@ -33,7 +33,7 @@
     })
 </script>
 
-<style>
+<style scoped>
     .notification-panel {
         width: 100%;
         height: 50px;

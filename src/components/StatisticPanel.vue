@@ -35,7 +35,7 @@
     })
 </script>
 
-<style>
+<style scoped>
     .statistic-panel {
         width: 100%;
         height: 58px;

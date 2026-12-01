@@ -1,95 +1,165 @@
-<template>
-    <div class="group-panel">
-        <div class="part-one">
-            <span v-if="icon" class="icon">{{ icon }}</span>
-            <span class="group-name">{{ text }}</span>
-        </div>
-        <div class="part-two">
-            <span class="student-number">{{ studentNumber }}</span>
-        </div>
-        <div class="part-three">
-            <button class="edit-group-btn">Edytuj grupę</button>
-        </div>
-        <button class="open-group-btn">-></button>
-    </div>
+<script setup lang="ts">
+import { ref } from 'vue';
 
-</template>
+type GroupStatus = 'Aktywna' | 'Zawieszona' | 'Zakończona';
 
-<script setup>
-    defineProps({
-        text: {
-            type: String,
-            required: true
-        },
-        studentNumber: {
-            type: String,
-            required: true
-        },
-        icon: {
-            type: String,
-            default: ''
-        }
-    })
+const props = defineProps<{
+  id: number;
+  text: string;
+  studentNumber: string;
+  subject: string;
+  status: GroupStatus;
+}>();
+
+const emit = defineEmits<{
+  edit: [groupId: number];
+  open: [groupId: number];
+  delete: [groupId: number];
+}>();
+
+
+
+function emitAction(action: 'edit' | 'open' | 'delete') {
+
+  switch (action) {
+    case 'edit':
+      emit('edit', props.id);
+      break;
+
+    case 'open':
+      emit('open', props.id);
+      break;
+
+    case 'delete':
+      emit('delete', props.id);
+      break;
+  }
+}
 </script>
 
-<style>
+<template>
+  <article class="group-panel">
+    <div class="part-one">
+      <span class="icon">()</span>
+      <div class="group-copy">
+        <span class="group-name">{{ text }}</span>
+        <span class="mobile-subject">{{ subject }}</span>
+      </div>
+    </div>
+
+    <span class="group-subject">{{ subject }}</span>
+    <span class="student-number">{{ studentNumber }}</span>
+    <span class="group-status" :class="`status-${status}`">{{ status }}</span>
+
+    <div class="part-three">
+      <button class="edit-group-btn" type="button" @click="emitAction('edit')">Edytuj grupę</button>
+      <button class="open-group-btn" type="button" aria-label="Otwórz grupę" @click="emitAction('open')">→</button>
+
+    </div>
+  </article>
+</template>
+
+<style scoped>
     .group-panel {
-        width: 100%;
-        height: 58px;
-        background: var(--yellow);
-        border: 5px solid var(--orange);
-        border-radius: 40px;
-        display: flex;
-        align-items: center;
-        padding: 10px 20px;
-        padding-right: 0;
-
+      width: 100%;
+      background: var(--yellow);
+      border: 5px solid var(--orange);
+      border-radius: 40px;
+      display: grid;
+      grid-template-columns: 2fr 1.2fr 1fr 1fr 150px;
+      align-items: center;
+      gap: 10px;
+      min-height: 75px;
+      padding: 10px 20px;
     }
 
-    .edit-group-btn {
-        background: var(--orange);
-        border: none;
-        border-radius: 40px;
-        height: 58px;
-        width: 150px;
-        cursor: pointer;
-        font-size: 18px;
-        margin-right: -5px;
+    .part-one { 
+      display: flex; 
+      align-items: center; 
+      gap: 10px; 
+      min-width: 0; 
     }
 
-    .edit-group-btn:hover {
-        background: var(--yellow);
-        border: 5px solid var(--orange);
+    .icon { 
+      font-size: 23px; 
+    }
+
+    .group-copy { 
+      display: grid; 
+      min-width: 0; 
+      gap: 3px; 
+    }
+
+    .group-name { 
+      overflow: hidden; 
+      text-overflow: ellipsis; 
+      white-space: nowrap; 
+      font-size: 18px;
+    }
+
+    .mobile-subject { 
+      display: none; 
+      font-size: 12px; 
+      opacity: .7; 
+    }
+
+    .group-subject, .student-number { 
+      font-size: 14px; 
+    }
+
+    .group-status { 
+      justify-self: start; 
+      padding: 6px 10px; 
+      border-radius: 30px; 
+      font-size: 13px; 
+      background: var(--beige);
+    }
+
+    .status-Aktywna { 
+      color: var(--green); 
+      border: 2px solid var(--green);
+    }
+
+    .status-Zawieszona { 
+      color: var(--blue);
+      border: 2px solid var(--blue);
+    }
+
+    .status-Zakończona { 
+      color: var(--pink);
+      border: 2px solid var(--pink);
+    }
+
+    .part-three { 
+      display: flex; 
+      align-items: center; 
+      justify-content: flex-end; 
+      gap: 5px; 
+    }
+
+    .edit-group-btn, .open-group-btn{
+      border: none;
+      height: 50px;
+      min-width: 55px;
+      align-items: center;
+      justify-content: center;
+      display: flex;
+      border-radius: 30px;
+      padding: 10px 15px;
+      background: var(--orange);
+      color: var(--purple);
+      cursor: pointer;
+      font-family: 'Sour Gummy';
     }
 
     .open-group-btn {
-        background: var(--orange);
-        border: none;
-        border-radius: 40px;
-        height: 58px;
-        width: 78px;
-        cursor: pointer;
-        font-size: 20px;
-        margin-right: -5px;
+      font-size: 20px;
     }
 
-    .open-group-btn:hover {
-        background: var(--yellow);
-        border: 5px solid var(--orange);
+    .edit-group-btn:hover, .open-group-btn:hover {
+      background: var(--yellow);
+      border: 5px solid var(--orange);
     }
 
-    .part-one {
-        flex: 2;
-        display: flex;
-        gap: 10px;
-        max-width: 500px;
-    }
 
-    .part-two {
-        flex: 2;
-    }
-
-    .part-three {
-        flex: 1;
-    }
 </style>

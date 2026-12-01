@@ -16,7 +16,7 @@
       <div class="welcome-text">Witaj ponownie!</div>
 
       <div class="box-container">
-        <button class="btn-wide" id="btn-tasks" @click="router.push('/zadania')">Zadania</button>
+        <button class="btn-wide" id="btn-tasks" @click="router.push('/przypisaneZadania')">Zadania</button>
          <button class="btn-wide" id="btn-statistics" @click="router.push('/statystyki')">Statystyki</button>
       </div>
 
