@@ -42,38 +42,7 @@ const selectPackage = (pkg) => {
 
 <template>
   <div class="packages-container">
-   
-    <div class="decorations" aria-hidden="true">
-    
-      <svg class="illus illus-clover" viewBox="0 0 100 100" fill="none" stroke="#c8d5b9" stroke-width="3">
-        <path d="M50 50 C30 20, 10 40, 40 50 C10 60, 30 80, 50 50 C70 80, 90 60, 60 50 C90 40, 70 20, 50 50 Z" />
-        <path d="M48 52 Q40 80 30 92" />
-      </svg>
-
-      
-      <svg class="illus illus-book" viewBox="0 0 130 90" fill="none" stroke="#f0c38e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M15 20 C35 15, 55 20, 65 30 C75 20, 95 15, 115 20 L115 72 C95 67, 75 72, 65 82 C55 72, 35 67, 15 72 Z" />
-        <line x1="65" y1="30" x2="65" y2="82" />
-        <path d="M8 26 L8 78 L122 78 L122 26" />
-      </svg>
-
-  
-      <svg class="illus illus-flask" viewBox="0 0 100 110" fill="none" stroke="#dfb5b2" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M38 15 L62 15 M42 15 L42 40 L20 85 C18 90, 22 95, 28 95 L72 95 C78 95, 82 90, 80 85 L58 40 L58 15" />
-        <line x1="27" y1="72" x2="73" y2="72" />
-      </svg>
-
-    
-      <svg class="illus illus-monitor" viewBox="0 0 120 100" fill="none" stroke="#e4d8b4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="15" y="15" width="90" height="60" rx="8" />
-        <line x1="60" y1="75" x2="60" y2="90" />
-        <line x1="40" y1="90" x2="80" y2="90" />
-      </svg>
-
-   
-      <svg class="illus illus-cloud" viewBox="0 0 100 100" fill="none" stroke="#e4d8b4" stroke-width="3">
-        <path d="M30 60 C15 60, 15 35, 35 35 C40 20, 65 20, 70 35 C85 35, 85 60, 70 60 Z" />
-      </svg>
+    <div class="decorations">
 
     
       <span class="deco num-7">7</span>

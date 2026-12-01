@@ -18,7 +18,62 @@ const features = [
 
 <template>
   <div class="landing-container">
-    <!-- EKRAN 1 (100vh) -->
+  
+    <div class="hero-ribbon" aria-hidden="true">
+      <svg viewBox="0 0 920 1800" preserveAspectRatio="xMaxYMin slice" fill="none">
+        <defs>
+         
+          <path
+            id="side-ribbon-curve"
+            d="M 140 -60 C 170 210, 760 150, 795 560 C 830 960, 630 1160, 795 1480 C 880 1650, 780 1760, 810 1860"
+          />
+
+        
+          <clipPath id="weave-top">
+            <rect x="240" y="120" width="240" height="220" />
+          </clipPath>
+          <clipPath id="weave-bottom">
+            <rect x="650" y="420" width="250" height="260" />
+          </clipPath>
+          <clipPath id="weave-scroll">
+            <rect x="640" y="1060" width="260" height="320" />
+          </clipPath>
+        </defs>
+
+       
+        <use href="#side-ribbon-curve" stroke="#f6c4c1" stroke-width="86" stroke-linecap="butt" />
+
+       
+        <path
+          d="M 380 -20 C 440 160, 260 320, 460 440 C 660 560, 560 760, 710 920 C 880 1100, 620 1320, 800 1560 C 890 1700, 750 1780, 730 1850"
+          stroke="#c6d4e1"
+          stroke-width="4"
+          fill="none"
+        />
+
+       
+        <path
+          d="M 650 220 C 900 180, 890 360, 720 440 C 560 520, 550 760, 860 880 C 920 1050, 640 1220, 740 1440 C 840 1650, 890 1750, 840 1850"
+          stroke="#f0c38e"
+          stroke-width="4"
+          fill="none"
+        />
+
+     
+        <use href="#side-ribbon-curve" stroke="#f6c4c1" stroke-width="86" stroke-linecap="butt" clip-path="url(#weave-top)" />
+        <use href="#side-ribbon-curve" stroke="#f6c4c1" stroke-width="86" stroke-linecap="butt" clip-path="url(#weave-bottom)" />
+        <use href="#side-ribbon-curve" stroke="#f6c4c1" stroke-width="86" stroke-linecap="butt" clip-path="url(#weave-scroll)" />
+
+       
+        <text class="ribbon-text" dy="8">
+          <textPath href="#side-ribbon-curve" startOffset="23%" text-anchor="middle">
+            UCZ SIĘ SZYBCIEJ I WYGODNIEJ
+          </textPath>
+        </text>
+      </svg>
+    </div>
+
+    
     <section class="hero-section">
       <header class="top-bar">
         <div class="brand" @click="router.push('/')">
@@ -28,11 +83,7 @@ const features = [
           <span>nazwa aplikacji</span>
         </div>
 
-        <svg class="top-leaves" viewBox="0 0 110 70" fill="none" aria-hidden="true">
-          <path d="M48 62 C22 56, 10 28, 26 10 C42 22, 50 45, 48 62 Z" fill="#6b8e78" />
-          <path d="M54 62 C60 32, 82 10, 104 4 C98 30, 78 54, 54 62 Z" fill="#8fb399" />
-        </svg>
-
+        
         <nav class="nav-actions">
           <button class="pill-btn btn-blue" @click="router.push('/pakiety')">
             Dopasuj pakiet
@@ -43,39 +94,12 @@ const features = [
         </nav>
       </header>
 
-      <div class="hero-ribbon" aria-hidden="true">
-        <svg viewBox="0 0 700 750" fill="none">
-          <path d="M 380 180 C 480 220, 420 380, 560 440 C 660 480, 620 650, 690 730" stroke="#c6d4e1" stroke-width="3" fill="none" />
-          <path d="M 430 350 C 550 380, 470 560, 590 640 C 660 690, 630 740, 650 760" stroke="#f0c38e" stroke-width="3" fill="none" />
-          <path d="M 90 -40 C 110 180, 580 80, 570 770" stroke="#f6c4c1" stroke-width="125" stroke-linecap="round" />
-          <path id="ribbon-text-path" d="M 105 -15 C 125 180, 572 95, 562 760" fill="none" />
-          <text class="ribbon-text">
-            <textPath href="#ribbon-text-path" startOffset="12%">UCZ SIĘ SZYBCIEJ I WYGODNIEJ</textPath>
-          </text>
-        </svg>
-      </div>
-
-      <div class="hero-decorations" aria-hidden="true">
-        <svg class="illus illus-atom" viewBox="0 0 100 100" fill="none" stroke="#e2d5b5" stroke-width="3">
-          <ellipse cx="50" cy="50" rx="42" ry="16" transform="rotate(-30 50 50)" />
-        </svg>
-
-        <span class="deco num-1">1</span>
-        <span class="deco num-3">3</span>
-        <span class="deco num-2">2</span>
-        <span class="deco num-6">6</span>
-        <span class="deco num-5">5</span>
-        <span class="deco num-1b">1</span>
-        <span class="deco num-9">9</span>
-        <span class="deco num-8">8</span>
-        <span class="deco num-7">7</span>
-        <span class="deco num-4">4</span>
-        <span class="deco num-0">0</span>
-      </div>
+      
     </section>
 
-    <!-- EKRAN 2 (PO SCROLLU) -->
+   
     <section class="below-fold-section">
+     
       <div class="main-content">
         <div class="features-grid">
           <div v-for="(feature, index) in features" :key="index" class="feature-card">
@@ -113,16 +137,7 @@ const features = [
         </div>
       </div>
 
-      <div class="bottom-decorations" aria-hidden="true">
-        <span class="deco num-7b">7</span>
-        <span class="deco num-4b">4</span>
-        <span class="deco num-5b">5</span>
-        <span class="deco num-9b">9</span>
-        <span class="deco num-2b">2</span>
-        <span class="deco num-6b">6</span>
-        <span class="deco num-8b">8</span>
-        <span class="deco num-1c">1</span>
-      </div>
+     
 
       <footer class="bottom-footer">
         <div class="footer-links">
@@ -144,17 +159,34 @@ const features = [
   box-sizing: border-box;
 }
 
+/*.landing-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  background-color: var(--beige, #f7f3e8);
+}*/
 .landing-container {
+  position: relative;
   width: 100%;
   height: 100vh; 
   overflow-y: auto; 
   overflow-x: hidden;
   scroll-snap-type: y mandatory; 
   scroll-behavior: smooth;
-  background-color: var(--beige, #f7f3e8);
+  background-color:  #ffffff;
+
+  
+  background-image: url('@/assets/tlo.svg'), url('@/assets/tlo2.svg');
+  background-size: 95% auto,88% auto;
+  background-position: top right, bottom center;
+  background-repeat: no-repeat, no-repeat;
+  background-attachment: local, local;
 }
 
-/* EKRAN 1 (100vh) */
 .hero-section {
   position: relative;
   width: 100%;
@@ -226,22 +258,23 @@ const features = [
   position: absolute;
   top: 0;
   right: 0;
-  width: 680px;
-  height: 100%;
+  width: 920px;
+  height: 200vh;
   pointer-events: none;
-  z-index: 2;
+  z-index: 1;
 }
 
 .hero-ribbon svg {
   width: 100%;
   height: 100%;
+  display: block;
 }
 
 .ribbon-text {
   fill: var(--purple, #4a3b5c);
-  font-size: 32px;
+  font-size: 35px;
   font-weight: 700;
-  letter-spacing: 2px;
+  letter-spacing: 2.5px;
 }
 
 .hero-decorations {
@@ -311,55 +344,69 @@ const features = [
   opacity: 0.75;
 }
 
-.num-1 { top: 22%; left: 1.5%; color: #c79a8d; }
-.num-3 { top: 14%; left: 43%; color: #f2be85; }
-.num-2 { top: 33%; left: 29%; color: #df9797; }
-.num-6 { top: 53%; left: 15%; color: #f2be85; }
-.num-5 { top: 67%; left: 0.5%; color: #9db7d1; }
-.num-1b { top: 52%; left: 56%; color: #c79a8d; }
-.num-9 { top: 63%; left: 42%; color: #b7ae8e; }
-.num-8 { top: 75%; left: 21%; color: #b7ae8e; }
-.num-7 { bottom: 1%; left: 4%; color: #7a7369; }
-.num-4 { bottom: 0.5%; left: 48%; color: #df9797; }
-.num-0 { bottom: 5%; left: 68%; color: #b7ae8e; }
 
+
+/* EKRAN 2 (PO SCROLLU) */
 .below-fold-section {
   position: relative;
   width: 100%;
-  min-height: 100vh; 
-  scroll-snap-align: start; 
-  padding: 60px 48px 24px;
+  min-height: 100vh;
+  scroll-snap-align: start;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  padding: 64px 48px 28px;
+  overflow: hidden;
 }
+
+.bottom-images {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2; 
+}
+
+
+
+/* Treść i stopka zawsze na wierzchu */
+.main-content,
+.bottom-footer {
+  position: relative;
+  z-index: 3;
+}
+
 
 .main-content {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   width: 100%;
-  max-width: 1050px;
+  max-width: 1060px;
   margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .features-grid {
+  width: 100%;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
-  margin-bottom: 52px;
+  margin-bottom: 56px;
 }
 
 .feature-card {
   background-color: #ebe2c8;
-  border-radius: 26px;
-  padding: 28px 16px 24px;
+  border-radius: 24px;
+  padding: 28px 18px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  min-height: 190px;
-  transition: transform 0.2s;
+  gap: 14px;
+  min-height: 185px;
+  transition: transform 0.2s ease;
 }
 
 .feature-card:hover {
@@ -367,46 +414,50 @@ const features = [
 }
 
 .star-large {
-  width: 82px;
-  height: 82px;
+  width: 48px;
+  height: 48px;
   color: var(--purple, #4a3b5c);
-  margin-bottom: 14px;
 }
 
 .feature-title {
-  font-size: 16px;
-  line-height: 1.25;
-  white-space: pre-line;
   margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  white-space: pre-line;
+  line-height: 1.3;
 }
 
 .audience-section {
-  max-width: 680px;
-  margin: 0 auto 60px;
-  text-align: center;
+  width: 100%;
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .section-heading {
-  font-size: 38px;
-  font-weight: 500;
-  margin: 0 0 22px;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 28px;
+  text-align: center;
 }
 
 .audience-columns {
+  width: 100%;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px;
-  margin-bottom: 24px;
-  text-align: left;
+  gap: 48px;
+  margin-bottom: 40px;
 }
 
 .audience-pill {
+  display: inline-block;
   background-color: var(--light-blue, #b3cbe0);
   border-radius: 999px;
-  padding: 12px 24px;
-  text-align: center;
-  font-size: 19px;
-  margin-bottom: 14px;
+  padding: 10px 28px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 18px;
 }
 
 .audience-list {
@@ -415,28 +466,24 @@ const features = [
   margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-}
-
-.audience-list li {
-  font-size: 15px;
-  line-height: 1.35;
+  gap: 12px;
+  font-size: 18px;
 }
 
 .btn-choose-package {
-  width: 100%;
-  background-color: var(--light-blue, #b3cbe0);
+  background-color: #c5be9e;
   border: none;
   border-radius: 999px;
-  padding: 13px 24px;
-  font-size: 18px;
-  letter-spacing: 0.5px;
+  padding: 16px 42px;
+  font-size: 21px;
+  font-weight: 700;
   cursor: pointer;
-  transition: border-bottom 0.15s, transform 0.1s;
+  transition: transform 0.15s ease, filter 0.15s ease;
 }
 
 .btn-choose-package:hover {
-  border-bottom: 4px solid var(--purple, #4a3b5c);
+  transform: translateY(-2px);
+  filter: brightness(0.95);
 }
 
 .bottom-decorations {
@@ -446,33 +493,34 @@ const features = [
   z-index: 1;
 }
 
-.num-7b { bottom: 26%; left: 6%; color: #8c857b; }
-.num-4b { bottom: 16%; left: 24%; color: var(--pink, #e28d93); }
-.num-5b { bottom: 8%; left: 30%; color: var(--light-blue, #a7bdd4); }
-.num-9b { bottom: 30%; right: 15%; color: #b7ae8e; }
-.num-2b { bottom: 24%; right: 7%; color: var(--pink, #e28d93); }
-.num-6b { bottom: 14%; right: 22%; color: #f2be85; }
-.num-8b { bottom: 16%; right: 9%; color: #b7ae8e; }
-.num-1c { bottom: 7%; right: 19%; color: var(--pink, #e28d93); }
+.num-7b { top: 12%; left: 3%; color: #7a7369; }
+.num-4b { top: 38%; left: 6%; color: #df9797; }
+.num-5b { bottom: 16%; left: 4%; color: #9db7d1; }
+.num-9b { bottom: 8%; left: 22%; color: #b7ae8e; }
+.num-2b { top: 18%; right: 26%; color: #df9797; }
+.num-6b { top: 52%; right: 24%; color: #f2be85; }
+.num-8b { bottom: 20%; right: 18%; color: #b7ae8e; }
+.num-1c { bottom: 9%; right: 6%; color: #c79a8d; }
 
 .bottom-footer {
   position: relative;
-  z-index: 2;
+  z-index: 3;
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 14px;
-  padding-top: 20px;
+  padding-top: 24px;
+  font-size: 16px;
 }
 
 .footer-links {
   display: flex;
-  gap: 32px;
+  gap: 28px;
 }
 
 .footer-links a {
   text-decoration: none;
-  cursor: pointer;
+  font-weight: 600;
 }
 
 .footer-links a:hover {
@@ -480,21 +528,12 @@ const features = [
 }
 
 @media (max-width: 900px) {
-  .hero-section {
-    padding: 20px;
-  }
-  .hero-ribbon {
-    width: 380px;
-    opacity: 0.5;
-  }
   .features-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .audience-columns {
     grid-template-columns: 1fr;
-  }
-  .top-leaves {
-    display: none;
+    gap: 28px;
   }
 }
 </style>

@@ -18,6 +18,11 @@ const router = createRouter({
       component: () => import('../views/PackagesView.vue')
     },
     {
+       path: '/purchase-data',
+      name: 'purchaseData',
+      component: () => import('../views/PurchaseData.vue')
+    },
+    {
       path: '/dashboard',
       name: 'dashboard',
       component: MainPage,
