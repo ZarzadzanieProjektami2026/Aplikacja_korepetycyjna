@@ -6,13 +6,13 @@ const router = useRouter()
 </script>
 <template>
     <div class="side-menu">
-        <button class="icon-btn" id="btn-main-page" @click="router.push('/stronaGłówna')">()</button>
+        <button class="icon-btn" id="btn-main-page" @click="router.push('/stronaGłówna')">★</button>
         <div class="btn-name">Strona Główna</div>
 
-        <button class="icon-btn" id="btn-account"@click="router.push('/mojekonto')">()</button>
+        <button class="icon-btn" id="btn-account"@click="router.push('/mojekonto')">★</button>
         <div class="btn-name">Konto</div>
 
-        <button class="icon-btn" id="btn-tasks" @click="router.push('/przypisaneZadania')">()</button>
+        <button class="icon-btn" id="btn-tasks" @click="router.push('/przypisaneZadania')">★</button>
         <div class="btn-name">Zadania</div>
 
         <button class="icon-btn" id="btn-groups" @click="router.push('/grupy')">★</button>
@@ -23,6 +23,9 @@ const router = useRouter()
 
         <button class="icon-btn" id="btn-statistics" @click="router.push('/statystyki')">★</button>
         <div class="btn-name">Statystyki</div>
+
+        <button class="icon-btn" id="btn-database" @click="router.push('/database')">★</button>
+        <div class="btn-name">Baza Zadań</div>
     </div>
 
 </template>
@@ -43,13 +46,19 @@ const router = useRouter()
         align-content: center;
     }
 
-    .side-menu .icon-btn {
+     .side-menu .icon-btn {
         height: 48px;
         width: 48px;
         border-radius: 100%;
         border: none;
         background: var(--beige);
         cursor: pointer;
+        font-size: 28px; 
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
     }
 
     .side-menu .icon-btn:hover {

@@ -107,9 +107,7 @@ function getEventsForDate(dateStr: string) {
 
   <div class="container">
  
-    <button class="close-btn" @click="router.push('/dashboard')" title="Wróć na stronę główną">
-      x
-    </button>
+  
 
     <div class="calendar-header">
       <div class="page-title">Kalendarz</div>
@@ -159,11 +157,14 @@ function getEventsForDate(dateStr: string) {
   background: var(--beige);
   margin-left: 65px;
   width: calc(100% - 65px);
-  min-height: 100vh;
+  height: 100vh;
   padding: 25px 35px;
   font-family: 'Sour Gummy', sans-serif;
   color: var(--purple);
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
 
 .close-btn {
@@ -194,13 +195,10 @@ function getEventsForDate(dateStr: string) {
   gap: 15px;
 }
 
-.page-title {
-  font-size: clamp(32px, 4vw, 48px);
-  font-weight: normal;
-  color: var(--blue);
-  justify-self: start;
-}
-
+.page-title { 
+    font-size: 48px; 
+    color: var(--purple); 
+  }
 .month-switcher {
   display: flex;
   align-items: center;
@@ -242,27 +240,27 @@ function getEventsForDate(dateStr: string) {
 }
 
 .calendar-board {
+  flex: 1;
+  min-height: 0;
   background: var(--light-blue);
   border: 3px solid var(--blue);
   border-radius: 28px;
-  padding: 12px;
+  padding: 10px;
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 10px;
+  grid-auto-rows: 1fr;
+  gap: 8px;
 }
-
 .day-card {
   background: var(--beige);
   border: 2.5px solid var(--blue);
   border-radius: 20px;
-  aspect-ratio: 1.25 / 1;
-  min-height: 95px;
-  padding: 10px 12px;
+  padding: 8px 12px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
+  overflow: hidden;
 }
-
 .empty-card {
   background: transparent;
   border: none;

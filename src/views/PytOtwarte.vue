@@ -177,7 +177,7 @@ const toggleFavorite = (item) => {
 }
 
 .page-title {
-  font-size: 38px;
+  font-size: 48px;
   margin: 0;
   white-space: nowrap;
 }
@@ -198,7 +198,7 @@ const toggleFavorite = (item) => {
   border: none;
   background: transparent;
   outline: none;
-  font-size: 16px;
+  font-size: 25px;
 }
 
 
@@ -214,7 +214,7 @@ const toggleFavorite = (item) => {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 16px;
+  font-size: 30px;
 }
 
 .filter-select {
@@ -222,7 +222,7 @@ const toggleFavorite = (item) => {
   border: 1.5px solid var(--purple, #6a4973);
   border-radius: 999px;
   padding: 8px 24px;
-  font-size: 15px;
+  font-size: 25px;
   min-width: 210px;
   cursor: pointer;
 }
@@ -234,7 +234,7 @@ const toggleFavorite = (item) => {
   border: none;
   border-radius: 999px;
   padding: 10px 44px;
-  font-size: 16px;
+  font-size: 25px;
   cursor: pointer;
 }
 

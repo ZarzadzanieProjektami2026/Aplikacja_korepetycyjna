@@ -114,14 +114,14 @@ const handleSubmit = () => {
 }
 
 .page-title {
-  font-size: 42px;
+  font-size: 60px;
   color: var(--pink);
   line-height: 1.1;
   margin-bottom: 6px;
 }
 
 .email-subtitle {
-  font-size: 16px;
+  font-size: 25px;
   opacity: 0.8;
   margin-bottom: 28px;
 }
@@ -129,7 +129,7 @@ const handleSubmit = () => {
 .edit-form {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 25px;
 }
 
 .input-pill {
@@ -160,7 +160,7 @@ const handleSubmit = () => {
   border: none;
   background: transparent;
   outline: none;
-  font-size: 18px;
+  font-size: 25px;
   font-family: 'Sour Gummy', sans-serif;
 }
 
@@ -175,10 +175,9 @@ const handleSubmit = () => {
   border-radius: 40px;
   border: none;
   background-color: #b7ae8e;
-  color: #ffffff;
+  color:  var(--purple);
   font-size: 20px;
   cursor: pointer;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
   transition: transform 0.1s, border-bottom 0.1s;
 }
 

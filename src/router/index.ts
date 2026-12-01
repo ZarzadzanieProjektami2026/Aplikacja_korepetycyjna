@@ -68,7 +68,31 @@ const router = createRouter({
       name: 'zadanieUcznia',
       component: () => import('../views/TaskView.vue'),
       props: true,
-    }
+    },
+    {
+      path: '/PytOtwarte',
+      name: 'pytOtwarte',
+      component: () => import('../views/PytOtwarte.vue'), 
+      meta: { requiresAuth: true }
+     },
+      {
+      path: '/quizy',
+      name: 'quizy',
+      component: () => import('../views/Quizy.vue'), 
+      meta: { requiresAuth: true }
+     },
+      {
+      path: '/fiszki',
+      name: 'fiszki',
+      component: () => import('../views/Fiszki.vue'), 
+      meta: { requiresAuth: true }
+     },
+     {
+      path: '/database',
+      name: 'database',
+      component: () => import('../views/TaskDatabaseView.vue'),
+       meta: { requiresAuth: true }
+    },
   ],
 })
 
