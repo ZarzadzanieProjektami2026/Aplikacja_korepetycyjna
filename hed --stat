@@ -1,0 +1,300 @@
+frontend/src/components/GroupDropDownList.vue:39: trailing whitespace.
+[32m+[m[32m    </div>[m[41m    [m
+frontend/src/components/GroupPanel.vue:76: trailing whitespace.
+[32m+[m[32m    .part-one {[m[41m [m
+frontend/src/components/GroupPanel.vue:77: trailing whitespace.
+[32m+[m[32m      display: flex;[m[41m [m
+frontend/src/components/GroupPanel.vue:78: trailing whitespace.
+[32m+[m[32m      align-items: center;[m[41m [m
+frontend/src/components/GroupPanel.vue:79: trailing whitespace.
+[32m+[m[32m      gap: 10px;[m[41m [m
+frontend/src/components/GroupPanel.vue:80: trailing whitespace.
+[32m+[m[32m      min-width: 0;[m[41m [m
+frontend/src/components/GroupPanel.vue:83: trailing whitespace.
+[32m+[m[32m    .icon {[m[41m [m
+frontend/src/components/GroupPanel.vue:84: trailing whitespace.
+[32m+[m[32m      font-size: 23px;[m[41m [m
+frontend/src/components/GroupPanel.vue:87: trailing whitespace.
+[32m+[m[32m    .group-copy {[m[41m [m
+frontend/src/components/GroupPanel.vue:88: trailing whitespace.
+[32m+[m[32m      display: grid;[m[41m [m
+frontend/src/components/GroupPanel.vue:89: trailing whitespace.
+[32m+[m[32m      min-width: 0;[m[41m [m
+frontend/src/components/GroupPanel.vue:90: trailing whitespace.
+[32m+[m[32m      gap: 3px;[m[41m [m
+frontend/src/components/GroupPanel.vue:93: trailing whitespace.
+[32m+[m[32m    .group-name {[m[41m [m
+frontend/src/components/GroupPanel.vue:94: trailing whitespace.
+[32m+[m[32m      overflow: hidden;[m[41m [m
+frontend/src/components/GroupPanel.vue:95: trailing whitespace.
+[32m+[m[32m      text-overflow: ellipsis;[m[41m [m
+frontend/src/components/GroupPanel.vue:96: trailing whitespace.
+[32m+[m[32m      white-space: nowrap;[m[41m [m
+frontend/src/components/GroupPanel.vue:100: trailing whitespace.
+[32m+[m[32m    .mobile-subject {[m[41m [m
+frontend/src/components/GroupPanel.vue:101: trailing whitespace.
+[32m+[m[32m      display: none;[m[41m [m
+frontend/src/components/GroupPanel.vue:102: trailing whitespace.
+[32m+[m[32m      font-size: 12px;[m[41m [m
+frontend/src/components/GroupPanel.vue:103: trailing whitespace.
+[32m+[m[32m      opacity: .7;[m[41m [m
+frontend/src/components/GroupPanel.vue:106: trailing whitespace.
+[32m+[m[32m    .group-subject, .student-number {[m[41m [m
+frontend/src/components/GroupPanel.vue:107: trailing whitespace.
+[32m+[m[32m      font-size: 14px;[m[41m [m
+frontend/src/components/GroupPanel.vue:110: trailing whitespace.
+[32m+[m[32m    .group-status {[m[41m [m
+frontend/src/components/GroupPanel.vue:111: trailing whitespace.
+[32m+[m[32m      justify-self: start;[m[41m [m
+frontend/src/components/GroupPanel.vue:112: trailing whitespace.
+[32m+[m[32m      padding: 6px 10px;[m[41m [m
+frontend/src/components/GroupPanel.vue:113: trailing whitespace.
+[32m+[m[32m      border-radius: 30px;[m[41m [m
+frontend/src/components/GroupPanel.vue:114: trailing whitespace.
+[32m+[m[32m      font-size: 13px;[m[41m [m
+frontend/src/components/GroupPanel.vue:118: trailing whitespace.
+[32m+[m[32m    .status-Aktywna {[m[41m [m
+frontend/src/components/GroupPanel.vue:119: trailing whitespace.
+[32m+[m[32m      color: var(--green);[m[41m [m
+frontend/src/components/GroupPanel.vue:123: trailing whitespace.
+[32m+[m[32m    .status-Zawieszona {[m[41m [m
+frontend/src/components/GroupPanel.vue:128: trailing whitespace.
+[32m+[m[32m    .status-Zakończona {[m[41m [m
+frontend/src/components/GroupPanel.vue:133: trailing whitespace.
+[32m+[m[32m    .part-three {[m[41m [m
+frontend/src/components/GroupPanel.vue:134: trailing whitespace.
+[32m+[m[32m      display: flex;[m[41m [m
+frontend/src/components/GroupPanel.vue:135: trailing whitespace.
+[32m+[m[32m      align-items: center;[m[41m [m
+frontend/src/components/GroupPanel.vue:136: trailing whitespace.
+[32m+[m[32m      justify-content: flex-end;[m[41m [m
+frontend/src/components/GroupPanel.vue:137: trailing whitespace.
+[32m+[m[32m      gap: 5px;[m[41m [m
+frontend/src/components/IconButton.vue:33: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/components/IconButton.vue:37: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/components/IconButton.vue:44: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/components/NotificationPanel.vue:9: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/components/SideMenu.vue:56: trailing whitespace.
+[32m+[m[32m        font-size: 28px;[m[41m [m
+frontend/src/components/StatisticPanel.vue:47: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/components/StudentPanel.vue:43: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/components/TaskInProgress.vue:58: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/router/index.ts:75: trailing whitespace.
+[32m+[m[32m      component: () => import('../views/PytOtwarte.vue'),[m[41m [m
+frontend/src/router/index.ts:81: trailing whitespace.
+[32m+[m[32m      component: () => import('../views/Quizy.vue'),[m[41m [m
+frontend/src/router/index.ts:87: trailing whitespace.
+[32m+[m[32m      component: () => import('../views/Fiszki.vue'),[m[41m [m
+frontend/src/views/AssignedTasksPage.vue:214: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/views/AssignedTasksPage.vue:490: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/views/AssignedTasksPage.vue:540: trailing whitespace.
+[32m+[m[32m        border-bottom: 5px solid var(--purple);[m[41m    [m
+frontend/src/views/AssignedTasksPage.vue:635: trailing whitespace.
+[32m+[m[32m        padding: 5px;[m[41m   [m
+frontend/src/views/AssignedTasksPage.vue:642: trailing whitespace.
+[32m+[m[32m        padding: 5px;[m[41m   [m
+frontend/src/views/AssignedTasksPage.vue:657: trailing whitespace.
+[32m+[m[32m        padding: 5px;[m[41m   [m
+frontend/src/views/AssignedTasksPage.vue:664: trailing whitespace.
+[32m+[m[32m        padding: 5px;[m[41m   [m
+frontend/src/views/AssignedTasksPage.vue:676: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/views/AssignedTasksPage.vue:681: trailing whitespace.
+[32m+[m[41m        [m
+frontend/src/views/CalendarPage.vue:109: trailing whitespace.
+[32m+[m[41m [m
+frontend/src/views/CalendarPage.vue:110: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/views/CalendarPage.vue:198: trailing whitespace.
+[32m+[m[32m.page-title {[m[41m [m
+frontend/src/views/CalendarPage.vue:199: trailing whitespace.
+[32m+[m[32m    font-size: 48px;[m[41m [m
+frontend/src/views/CalendarPage.vue:200: trailing whitespace.
+[32m+[m[32m    color: var(--purple);[m[41m [m
+frontend/src/views/Fiszki.vue:60: trailing whitespace.
+[32m+[m[41m   [m
+frontend/src/views/Fiszki.vue:63: trailing whitespace.
+[32m+[m[41m  [m
+frontend/src/views/Fiszki.vue:65: trailing whitespace.
+[32m+[m[41m    [m
+frontend/src/views/Fiszki.vue:80: trailing whitespace.
+[32m+[m[41m     [m
+frontend/src/views/Fiszki.vue:105: trailing whitespace.
+[32m+[m[41m      [m
+frontend/src/views/Fiszki.vue:168: trailing whitespace.
+[32m+[m[32m  margin-left: 100px;[m[41m [m
+frontend/src/views/GroupsPage.vue:783: trailing whitespace.
+[32m+[m[32m  .page-header {[m[41m [m
+frontend/src/views/GroupsPage.vue:785: trailing whitespace.
+[32m+[m[32m    align-items: center;[m[41m [m
+frontend/src/views/GroupsPage.vue:786: trailing whitespace.
+[32m+[m[32m    justify-content: space-between;[m[41m [m
+frontend/src/views/GroupsPage.vue:790: trailing whitespace.
+[32m+[m[32m  .page-title {[m[41m [m
+frontend/src/views/GroupsPage.vue:791: trailing whitespace.
+[32m+[m[32m    font-size: 48px;[m[41m [m
+frontend/src/views/GroupsPage.vue:792: trailing whitespace.
+[32m+[m[32m    color: var(--purple);[m[41m [m
+frontend/src/views/GroupsPage.vue:803: trailing whitespace.
+[32m+[m[32m    min-height: 50px;[m[41m [m
+frontend/src/views/GroupsPage.vue:805: trailing whitespace.
+[32m+[m[32m    padding: 8px 18px;[m[41m [m
+frontend/src/views/GroupsPage.vue:808: trailing whitespace.
+[32m+[m[32m  #save-group-btn:hover, .small-orange-btn:hover {[m[41m [m
+frontend/src/views/GroupsPage.vue:809: trailing whitespace.
+[32m+[m[32m    background: var(--yellow);[m[41m [m
+frontend/src/views/GroupsPage.vue:810: trailing whitespace.
+[32m+[m[32m    border: 5px solid var(--orange);[m[41m [m
+frontend/src/views/GroupsPage.vue:817: trailing whitespace.
+[32m+[m[32m  .toolbar {[m[41m [m
+frontend/src/views/GroupsPage.vue:818: trailing whitespace.
+[32m+[m[32m    display: grid;[m[41m [m
+frontend/src/views/GroupsPage.vue:819: trailing whitespace.
+[32m+[m[32m    grid-template-columns: minmax(220px, 1.7fr) repeat(3, minmax(130px, 1fr));[m[41m [m
+frontend/src/views/GroupsPage.vue:820: trailing whitespace.
+[32m+[m[32m    gap: 10px;[m[41m [m
+frontend/src/views/GroupsPage.vue:821: trailing whitespace.
+[32m+[m[32m    margin-bottom: 16px;[m[41m [m
+frontend/src/views/GroupsPage.vue:825: trailing whitespace.
+[32m+[m[32m    display: flex;[m[41m [m
+frontend/src/views/GroupsPage.vue:826: trailing whitespace.
+[32m+[m[32m    align-items: center;[m[41m [m
+frontend/src/views/GroupsPage.vue:827: trailing whitespace.
+[32m+[m[32m    gap: 10px;[m[41m [m
+frontend/src/views/GroupsPage.vue:829: trailing whitespace.
+[32m+[m[32m    border: none;[m[41m [m
+frontend/src/views/GroupsPage.vue:830: trailing whitespace.
+[32m+[m[32m    border-radius: 40px;[m[41m [m
+frontend/src/views/GroupsPage.vue:831: trailing whitespace.
+[32m+[m[32m    background: var(--yellow);[m[41m [m
+frontend/src/views/GroupsPage.vue:856: trailing whitespace.
+[32m+[m[32m    width: 100%;[m[41m [m
+frontend/src/views/GroupsPage.vue:857: trailing whitespace.
+[32m+[m[32m    min-width: 0;[m[41m [m
+frontend/src/views/GroupsPage.vue:858: trailing whitespace.
+[32m+[m[32m    outline: 0;[m[41m [m
+frontend/src/views/GroupsPage.vue:860: trailing whitespace.
+[32m+[m[32m    background: transparent;[m[41m [m
+frontend/src/views/GroupsPage.vue:861: trailing whitespace.
+[32m+[m[32m    color: var(--purple);[m[41m [m
+frontend/src/views/GroupsPage.vue:862: trailing whitespace.
+[32m+[m[32m    font-size: 15px;[m[41m [m
+frontend/src/views/GroupsPage.vue:865: trailing whitespace.
+[32m+[m[32m  .search-box input::placeholder {[m[41m [m
+frontend/src/views/GroupsPage.vue:866: trailing whitespace.
+[32m+[m[32m    color: var(--purple);[m[41m [m
+frontend/src/views/GroupsPage.vue:867: trailing whitespace.
+[32m+[m[32m    opacity: 60%;[m[41m [m
+frontend/src/views/GroupsPage.vue:870: trailing whitespace.
+[32m+[m[32m  .search-box .icon {[m[41m [m
+frontend/src/views/GroupsPage.vue:871: trailing whitespace.
+[32m+[m[32m    font-size: 22px;[m[41m [m
+frontend/src/views/GroupsPage.vue:874: trailing whitespace.
+[32m+[m[32m  .toolbar select {[m[41m [m
+frontend/src/views/GroupsPage.vue:875: trailing whitespace.
+[32m+[m[32m    width: 100%;[m[41m [m
+frontend/src/views/GroupsPage.vue:877: trailing whitespace.
+[32m+[m[32m    font-size: 14px;[m[41m [m
+frontend/src/views/GroupsPage.vue:881: trailing whitespace.
+[32m+[m[32m    display: grid;[m[41m [m
+frontend/src/views/GroupsPage.vue:882: trailing whitespace.
+[32m+[m[32m    grid-template-columns: 2fr 1.2fr 1fr 1fr 150px;[m[41m [m
+frontend/src/views/GroupsPage.vue:883: trailing whitespace.
+[32m+[m[32m    gap: 10px;[m[41m [m
+frontend/src/views/GroupsPage.vue:884: trailing whitespace.
+[32m+[m[32m    padding: 0 18px 8px;[m[41m [m
+frontend/src/views/GroupsPage.vue:885: trailing whitespace.
+[32m+[m[32m    color: var(--purple);[m[41m [m
+frontend/src/views/GroupsPage.vue:886: trailing whitespace.
+[32m+[m[32m    opacity: 60%;[m[41m [m
+frontend/src/views/GroupsPage.vue:887: trailing whitespace.
+[32m+[m[32m    font-size: 14px;[m[41m [m
+frontend/src/views/GroupsPage.vue:890: trailing whitespace.
+[32m+[m[32m  .groups-container {[m[41m [m
+frontend/src/views/GroupsPage.vue:891: trailing whitespace.
+[32m+[m[32m    display: grid;[m[41m [m
+frontend/src/views/GroupsPage.vue:892: trailing whitespace.
+[32m+[m[32m    gap: 10px;[m[41m [m
+frontend/src/views/GroupsPage.vue:895: trailing whitespace.
+[32m+[m[32m  .empty-state {[m[41m [m
+frontend/src/views/GroupsPage.vue:896: trailing whitespace.
+[32m+[m[32m    padding: 30px;[m[41m [m
+frontend/src/views/GroupsPage.vue:897: trailing whitespace.
+[32m+[m[32m    text-align: center;[m[41m [m
+frontend/src/views/GroupsPage.vue:898: trailing whitespace.
+[32m+[m[32m    border-radius: 30px;[m[41m [m
+frontend/src/views/GroupsPage.vue:899: trailing whitespace.
+[32m+[m[32m    background: var(--yellow);[m[41m [m
+frontend/src/views/GroupsPage.vue:900: trailing whitespace.
+[32m+[m[32m    color: var(--purple);[m[41m [m
+frontend/src/views/GroupsPage.vue:903: trailing whitespace.
+[32m+[m[32m  .empty-state p {[m[41m [m
+frontend/src/views/GroupsPage.vue:904: trailing whitespace.
+[32m+[m[32m    margin: 8px 0 15px;[m[41m [m
+frontend/src/views/GroupsPage.vue:907: trailing whitespace.
+[32m+[m[32m  .secondary-btn, .cancel-btn {[m[41m [m
+frontend/src/views/GroupsPage.vue:908: trailing whitespace.
+[32m+[m[32m    border: 2px solid var(--orange);[m[41m [m
+frontend/src/views/GroupsPage.vue:909: trailing whitespace.
+[32m+[m[32m    border-radius: 30px;[m[41m [m
+frontend/src/views/GroupsPage.vue:910: trailing whitespace.
+[32m+[m[32m    padding: 9px 16px;[m[41m [m
+frontend/src/views/GroupsPage.vue:911: trailing whitespace.
+[32m+[m[32m    background: var(--beige);[m[41m [m
+frontend/src/views/GroupsPage.vue:912: trailing whitespace.
+[32m+[m[32m    color: var(--purple);[m[41m [m
+frontend/src/views/GroupsPage.vue:915: trailing whitespace.
+[32m+[m[32m  .overlay {[m[41m [m
+frontend/src/views/GroupsPage.vue:916: trailing whitespace.
+[32m+[m[32m    position: fixed;[m[41m [m
+frontend/src/views/GroupsPage.vue:917: trailing whitespace.
+[32m+[m[32m    inset: 0;[m[41m [m
+frontend/src/views/GroupsPage.vue:919: trailing whitespace.
+[32m+[m[32m    display: flex;[m[41m [m
+frontend/src/views/GroupsPage.vue:920: trailing whitespace.
+[32m+[m[32m    align-items: center;[m[41m [m
+frontend/src/views/GroupsPage.vue:921: trailing whitespace.
+[32m+[m[32m    justify-content: center;[m[41m [m
+frontend/src/views/GroupsPage.vue:922: trailing whitespace.
+[32m+[m[32m    padding: 18px;[m[41m [m
+frontend/src/views/GroupsPage.vue:927: trailing whitespace.
+[32m+[m[32m    position: relative;[m[41m [m
+frontend/src/views/GroupsPage.vue:928: trailing whitespace.
+[32m+[m[32m    width: min(550px, calc(100vw - 28px));[m[41m [m
+frontend/src/views/GroupsPage.vue:932: trailing whitespace.
+[32m+[m[32m    border-radius: 40px;[m[41m [m
+frontend/src/views/GroupsPage.vue:933: trailing whitespace.
+[32m+[m[32m    background: var(--beige);[m[41m [m
+frontend/src/views/GroupsPage.vue:937: trailing whitespace.
+[32m+[m[32m  .details-panel {[m[41m [m
+frontend/src/views/GroupsPage.vue:938: trailing whitespace.
+[32m+[m[32m    width: min(760px, calc(100vw - 28px));[m[41m [m
+frontend/src/views/GroupsPage.vue:942: trailing whitespace.
+[32m+[m[32m    width: min(550px, calc(100vw - 28px));[m[41m [m
+frontend/src/views/GroupsPage.vue:945: trailing whitespace.
+[32m+[m[32m  .modal-header {[m[41m [m
+frontend/src/views/GroupsPage.vue:946: trailing whitespace.
+[32m+[m[32m    display: flex;[m[41m [m
+frontend/src/views/GroupsPage.vue:947: trailing whitespace.
+[32m+[m[32m    align-items: flex-start;[m[41m [m
+frontend/src/views/GroupsPage.vue:948: trailing whitespace.
+[32m+[m[32m    justify-content: space-between;[m[41m [m
+frontend/src/views/GroupsPage.vue:949: trailing whitespace.
+[32m+[m[32m    gap: 15px;[m[41m [m
+frontend/src/views/GroupsPage.vue:950: trailing whitespace.
+[32m+[m[32m    position: relative;[m[41m [m
+frontend/src/views/GroupsPage.vue:953: trailing whitespace.
+[32m+[m[32m  .panel-title {[m[41m [m
+frontend/src/views/GroupsPage.vue:954: trailing whitespace.
+[32m+[m[32m    margin: 10px 0 15px;[m[41m [m
+frontend/src/views/GroupsPage.vue:955: trailing whitespace.
+[32m+[m[32m    font-size: 38px;[m[41m 
